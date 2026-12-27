@@ -357,5 +357,3 @@ OIBSIP/
 **Level:** Level 1  
 **Task:** Task 1 – Exploratory Data Analysis on Retail Sales Data  
 
-## 15. Author
-Subhrajit Sinha
